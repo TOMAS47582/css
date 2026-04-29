@@ -1,0 +1,23 @@
+body{background-color: rgb(56, 17, 72);
+font-family:Arial,sans-serif;
+}
+h1{color: rgb(255, 255, 255);
+}
+p { font-size: 20px;
+}
+header{background-color: aqua;
+padding: 10px;}
+
+nav{ background-color: bisque;}
+
+footer{background-color: black;
+color: white;}
+
+section
+{margin: 20px;}
+.resaltado
+{color: aliceblue;
+font-weight: bold;}
+
+#unico{color: brown;
+font-size: 40x;}
